@@ -50,5 +50,5 @@ CREATE TABLE IF NOT EXISTS reservations (
 
 -- Seed an admin user (password: admin123) - change later!
 INSERT INTO users (name,email,password_hash,is_admin,phone) VALUES
-('Admin','admin@example.com', '$2y$10$eP9u5bR9sA1k2c7cF8oW6u1bH1b8n3kKkWJZq6k1Y6u9l1aJ2j3y2', 1, NULL)
+('Admin','admin@example.com', '$2y$12$Ft6Sw1TBJ81VMiLDKgpCmukXsd7bWR4SsNiWWb3O4itjiXPdavLpC', 1, NULL)
 ON DUPLICATE KEY UPDATE email=email;
